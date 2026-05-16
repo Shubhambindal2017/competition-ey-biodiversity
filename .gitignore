@@ -1,0 +1,29 @@
+# Data
+data/raw/
+data/processed/
+*.csv
+
+# Outputs
+outputs/
+submissions/
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment
+.env
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,31 @@
+# Baseline experiment config
+# Override mlcore defaults for this competition
+
+name: baseline
+description: "Baseline experiment"
+seed: 42
+
+data:
+  train_path: data/raw/train.csv
+  test_path: data/raw/test.csv
+  target: target
+  id_col: id
+
+cv:
+  strategy: stratified
+  n_splits: 5
+
+model:
+  name: lgbm
+  task: classification
+  params:
+    n_estimators: 1000
+    learning_rate: 0.05
+    num_leaves: 31
+
+eval:
+  metric: f1
+
+tracking:
+  backend: local
+  experiment: {{PROJECT_NAME}}
